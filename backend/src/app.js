@@ -1,16 +1,9 @@
 const express = require('express');
-const cors = require('cors');
 const boardRoutes = require('./routes/boardRoutes');
 
 function createApp() {
   const app = express();
 
-  app.use(
-    cors({
-      origin: process.env.FRONTEND_ORIGIN || '*',
-      methods: ['GET', 'POST', 'PATCH', 'DELETE', 'OPTIONS'],
-    })
-  );
   app.use(express.json());
 
   app.use('/api', boardRoutes);

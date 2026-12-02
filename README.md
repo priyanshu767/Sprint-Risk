@@ -1,4 +1,4 @@
-# Sprint Risk & Capacity Planning Studio
+    # Sprint Risk & Capacity Planning Studio
 
 Interactive sprint planning web application built with **Next.js** (frontend) and **Express.js + MongoDB Atlas** (backend), featuring a transparent 5-stage risk-scoring heuristic, a 6-scenario velocity simulator, and optimistic drag-and-drop board synchronization.
 
